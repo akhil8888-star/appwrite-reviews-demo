@@ -1,4 +1,3 @@
-
 def calculate_total(price, quantity):
     total = price * quantity
     return total
@@ -10,4 +9,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+print("Hello Appwrite Reviews!")
   
